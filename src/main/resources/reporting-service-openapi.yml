@@ -1,0 +1,5 @@
+Método	Endpoint	Descripción
+GET	/reports/customer/{customerId}/summary	Resumen consolidado de cliente (todos sus productos).
+GET	/reports/product/{productType}	Reporte general por tipo de producto en intervalo de tiempo.
+GET	/reports/system/commissions	Total comisiones por periodo.
+GET	/reports/system/operations	Estadísticas globales de operaciones.
